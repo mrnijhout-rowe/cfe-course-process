@@ -43,7 +43,9 @@ check
     - in student-facing text (a Canvas page, a deck's slides outside its
       notes, a quiz's questions, a check's projected half, a project
       handout, brief, rubric, form, or page), flags lesson numbers; on a
-      Canvas page, also flags anything that says when work is due
+      Canvas page, also flags anything that says when work is due, the
+      words "next class," and the teacher's name; on a page or a deck's
+      slides, flags a Codio code such as U6.L4
       (course/formats/STUDENT_FACING.md);
     - in a Plickers sheet (PLICKERS_*.md), confirms each question box is a
       `text` block with no backticks or bold marks inside;
@@ -144,6 +146,11 @@ CHECK_END_ONLY = "<!-- pipeline: end only -->"
 # outside a deck's or page's title, and nothing on a Canvas page about when
 # work is due.
 LESSON_NUMBER = re.compile(r"\blesson \d+\.\d+\b", re.I)
+# A Codio assignment goes by its title, not the outline's code; a Canvas
+# page says "we," not the teacher's name, and nothing about the next class.
+CODIO_CODE = re.compile(r"\bU\d+\.(?:L\d+|LAB|EX)\b")
+NEXT_CLASS = re.compile(r"\bnext class\b", re.I)
+TEACHER_NAME = re.compile(r"\bNijhout-Rowe\b")
 DUE_WORDS = re.compile(
     r"(\bdue\s+(?:before|by|on|at|in|tonight|tomorrow|this|next|date|\d)"
     r"|\b(?:is|are|was|were|it's|they're)\s+due\b"
@@ -872,7 +879,18 @@ def check_student_facing(path, text, report):
             continue
         if LESSON_NUMBER.search(line):
             report.fail(i + 1, "lesson number in student-facing text (course/formats/STUDENT_FACING.md)")
+        if (is_page or name.startswith("DECK_")) and not code[i]:
+            m = CODIO_CODE.search(line)
+            if m:
+                report.fail(i + 1, f'Codio code "{m.group(0)}"; use the title students see in Codio '
+                                   "(course/formats/STUDENT_FACING.md)")
         if is_page and not code[i]:
+            if NEXT_CLASS.search(line):
+                report.fail(i + 1, 'says "next class"; a Canvas page does not say what a later '
+                                   "class opens with (course/formats/STUDENT_FACING.md)")
+            if TEACHER_NAME.search(line):
+                report.fail(i + 1, 'names the teacher; a Canvas page says "we" '
+                                   "(course/formats/STUDENT_FACING.md)")
             m = DUE_WORDS.search(line)
             if m:
                 report.fail(i + 1, f'says when something is due ("{m.group(0)}"); '

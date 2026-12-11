@@ -257,15 +257,24 @@ the frontmatter fills it:
 title: "Lesson 4.1: A string is a sequence"
 type: class recap
 unit: Unit 4
-summary: What we did in class and what is due.
+summary: A for loop that visits every character of a string.
 details:
-  Codio: U6.L4 String Iteration, due before lesson 4.2
-  Next class: reading quiz on chapter 7
+  Codio: String Iteration
+  Reading: Think Python chapter 7
 ---
 
-## What happened in class
+## In class
 
-You wrote a `for` loop that visits every character of a string.
+We write a `for` loop that visits every character of a string.
+
+## Tonight
+
+- Read Think Python chapter 7, "Iteration and Search."
+- Codio String Iteration.
+
+## Slides
+
+The slides from class:
 ```
 
 - `type` is one of: assignment, quiz, discussion, page, reading, lab,

@@ -8,7 +8,10 @@ each cites its ledger entry. Form is tools/PREPARING_MATERIAL.md's
 ## Student-facing text
 
 - "You" is the student. **[RULE]** The teacher is Mr. Nijhout-Rowe, in
-  the third person (DECISIONS.md, 2026-10-05). Any monitoring claim
+  the third person (DECISIONS.md, 2026-10-05). **[RULE]** The
+  exception is a Canvas page: there the class is "we" ("We ran a
+  four-line program") and the teacher is not named (DECISIONS.md,
+  2026-12-11). `check` flags the name on a page. Any monitoring claim
   names the real mechanism once.
 - The words are the ones students have been taught, not the words a
   textbook would use. Decks and pages may reword text the plan
@@ -28,6 +31,18 @@ each cites its ledger entry. Form is tools/PREPARING_MATERIAL.md's
   "before next class," not "before lesson 4.4." Dan sets due dates in
   Canvas and Codio and says them in the room (DECISIONS.md,
   2026-10-07). `check` flags a due date on a page.
+- A Codio assignment goes by the title students see in Codio ("String
+  Iteration"), never by the outline's code ("U6.L4"). A lab or
+  exercise set that the outline gives only a code is named by its
+  topic and kind ("String Lab," "String Exercises"). `check` flags a
+  code on a page or a slide (Dan, 2026-12-11).
+- Pages and Tonight slides do not say when a quiz happens: not "no
+  quiz today," not "the period opened with the reading quiz," not
+  "reading quiz next class." Like due dates, Dan settles that in the
+  room. `check` flags "next class" on a page (Dan, 2026-12-11).
+- Anything online that a page names gets its link: a file students
+  download, the online version of a book chapter, the course Gemini
+  Gem (Dan, 2026-12-11).
 - A handout, an option brief, and a project page name no option, since
   Dan chooses which options a class is offered.
 
@@ -57,22 +72,28 @@ spring numbering. The slides, in order:
    the unit's comparison table. A table that grows across lessons
    shows its full frame every time, empty columns included, so
    students copy the whole frame and see that more is coming
-   (DECISIONS.md, 2026-10-07); the cells added today appear on click,
-   and until the slide maker can reveal cells, that is two slides,
-   before and after.
-6. The try-it prompt, as the plan gives it, with the ceiling variants
-   appearing on click below it.
+   (DECISIONS.md, 2026-10-07). Each cell added today gets its own
+   step: one slide for the frame as students last saw it, then one
+   more slide per new cell, each repeating the table with one more
+   cell filled (Dan, 2026-12-11).
+6. The try-it prompt, as the plan gives it, on a slide by itself. Then
+   a second slide that repeats the prompt with the ceiling variants
+   below it (Dan, 2026-12-11).
 7. The try-it key, with its output.
 8. The partner challenge or mini-project brief, as students see it,
-   when the plan marks it "project this."
+   when the plan marks it "project this." A mini-project slide shows
+   at most two options (Dan, 2026-12-11).
 9. The quick check, when the plan has one, in the shape the plan gives
    it: four choices get two slides (one saying the answer is a number
    from 1 to 4 and students hold up that many fingers on "show me,"
    then the question with its choices numbered 1 to 4 and the answer
    in the notes); anything else is the question on one slide and the
-   answer on the next or on click. A quick check is never rewritten
-   into four choices for the deck's sake.
-10. Tonight: the reading and the Codio work.
+   answer on the next. The answer slide repeats the "Quick check"
+   title and the whole question above the answer (Dan, 2026-12-11). A
+   quick check is never rewritten into four choices for the deck's
+   sake.
+10. Tonight: the reading and the Codio work, as a plain list with no
+    remarks about length, quizzes, or the next class.
 
 A diagram a concept needs goes in the deck as well as in the plan. In
 the `cfe` slide style a list item made only of inline code renders
@@ -89,24 +110,34 @@ the plan's Preparation list tells him to post the page whenever the
 plan posts something. Like the deck, it is written after the plan and
 copies it. Frontmatter for the `cfe` style: `title` and `unit` in the
 spring numbering, `type: class recap`, a one-line `summary`, and
-`details` for the header row, naming the Codio assignment, the reading,
-and what opens the next class, with no dates. The body, in order:
+`details` for the header row, naming the Codio assignment and the
+reading and nothing else, with no dates. The body, in order (Dan,
+2026-12-11, after he revised the Unit 4 pages he posted):
 
-1. **What happened in class.** In students' words: the idea, the
-   error hit on purpose if there was one, and what students built.
-2. **Links.** Everything the plan's Preparation list says to post: the
-   Python Tutor links students open themselves, files they download,
-   anything else "too long to type." Each link has its full address
-   and a few words saying what it is. Left out when the plan posts
-   nothing.
+1. **In class.** In students' words and in the present tense, so the
+   page reads the same before class and after: the idea, the error hit
+   on purpose if there was one, and what students build. It leaves out
+   how the period is run: quizzes, learning checks, what gets
+   collected.
+2. **Links.** Everything the plan's Preparation list says to post, and
+   any file students need in class whether or not the list says to
+   post it: the Python Tutor links students open themselves, files
+   they download, anything else "too long to type." Each link has its
+   full address and a few words saying what it is. When the section
+   holds code to copy and no link, its heading is "Code to copy." Left
+   out when there is nothing to post.
 3. **Tonight.** The reading and the Codio work, in the words of the
    deck's Tonight slide.
+4. **Slides.** The heading and one line, "The slides from class:",
+   under which Dan attaches the deck's PDF in Canvas.
 
 A unit also has a page, `units/NN-name/PAGE_N_Unit.md`, with
-`type: unit`: what the unit covers, what to bring, what is graded and
-in which category, how the unit's lessons run, and any table students
+`type: unit`, in this order: what the unit covers; any table students
 keep in the journal across the unit, as the empty frame with the
-lesson each part is added in. A project has one too,
+lesson each part is added in; what to bring, the Plickers card
+included; and what is graded and in which category. It does not
+describe how a lesson runs or list the lesson pages (Dan, 2026-12-11).
+A project has one too,
 `assessments/PROJECT_N_Page.md`, with `type: project`: it summarizes
 the handout and holds the links to the project's files; it does not
 replace the handout.
@@ -117,9 +148,13 @@ replace the handout.
   slide is in the plan; teacher talk in `notes`; no learning check
   slide; the Plickers slide's notes list the lesson's questions in the
   order run, with answers, and its wording differs from the other
-  decks; a growing table shows its full frame; a quick check keeps its
-  shape; `check` passes with only the expected notes about code blocks
+  decks; a growing table shows its full frame and adds one cell per
+  slide; the try-it prompt has a slide to itself before the ceilings;
+  a quick check keeps its shape and its answer slide repeats the
+  question; Codio titles, not codes; `check` passes with only the expected notes about code blocks
   that carry a link (tools/plan_check.py's manual, "Expected notes").
 - Page: beside its plan, student-facing, with the `cfe` frontmatter;
-  every link the plan says to post, each with its full address; no due
-  date in any form; `check` passes.
+  "we" and no teacher's name; Codio titles, not codes; nothing about
+  quizzes or the next class; every link the plan says to post and
+  every online thing the page names, each with its full address; the
+  Slides line at the end; no due date in any form; `check` passes.

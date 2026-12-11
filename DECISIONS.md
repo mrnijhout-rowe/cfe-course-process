@@ -75,6 +75,8 @@ under the last heading. No entry's wording was changed.*
 - 2026-10-05 [RULE] Student-facing text calls Dan "Mr. Nijhout-Rowe."
   (Rationale: carried from the fall 2026 text adventure lab's own
   ledger, 2026-09-22; that is what students call him.)
+  *Superseded in part 2026-12-11: on a Canvas page the class is "we"
+  and the teacher is not named. Everywhere else this stands.*
 - 2026-10-05 [DEFAULT] Time estimates run tight: minutes inside a
   lesson, days for a project, lessons for a unit. Dan stretches them
   in the room if needed. (Rationale: Dan's note in the text adventure
@@ -270,6 +272,16 @@ section.
   changes them by hand where he wants to. (Rationale: Dan, 2026-10-07;
   one set of numbers serves both semesters, as in the 2026-10-05
   unit-numbering entry.)
+
+## Decisions from the Unit 4 as-taught review (Dan, 2026-12-11)
+
+- 2026-12-11 [RULE] On a Canvas page the class is "we" and the teacher
+  is not named: "We ran a four-line program," not "Mr. Nijhout-Rowe
+  ran." Other student-facing text keeps the 2026-10-05 rule. The rule
+  lives in course/formats/STUDENT_FACING.md, "Student-facing text."
+  (Rationale: Dan made this change by hand on every Unit 4 page he
+  posted in fall 2026, lessons 4.1 and 4.4 to 4.9; generating pages in
+  the third person repeats that work for every lesson.)
 
 ## Carried over from the first build
 

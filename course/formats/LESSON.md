@@ -115,12 +115,18 @@ using them:
 
 **Try it** mirrors the demo with one thing changed. **Partner
 challenge** is one harder problem with ceiling variants, logic before
-syntax. Both carry a commented key.
+syntax. Both carry a commented key. Code that students write or read
+names its parameters and loop variables with words (`word`, `char`),
+not single letters; `i` for a position is fine (Dan, 2026-12-11, from
+his edits to the 4.1 deck).
 
 **Mini-project**, on the days the unit plan marks (DECISIONS.md,
 2026-10-05): the brief as students see it, marked "project this"; two
-or three options; what to look for while walking the room; one
-commented sample solution that was run. A small mini-project is a
+options, with any third under Extras for Dan to swap in; what to look
+for while walking the room; one commented sample solution that was
+run. Each option's base task has one hard part, and a second hard part
+(wrapping from z to a, keeping capitals) is a ceiling (Dan,
+2026-12-11). A small mini-project is a
 complete short program with at least one student choice, done in
 class, looked at by Dan while he walks the room, and not graded: ten
 to fifteen minutes early in the course, up to about twenty-five later.
