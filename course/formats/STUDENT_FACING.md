@@ -48,7 +48,7 @@ each cites its ledger entry. Form is tools/PREPARING_MATERIAL.md's
 
 ## Deck
 
-`lessons/DECK_N.N_Short_Name.md`, one per coding lesson, beside its
+`lessons/DECK_N.N_Short_Name.md`, one per lesson, beside its
 plan, with the same short name (DECISIONS.md, 2026-10-07). It holds
 what gets projected during the period and nothing else. Everything on
 a slide comes from the lesson plan: the deck is written after the plan
@@ -101,9 +101,29 @@ tiny, so each such item carries a few plain words after the code,
 changed in the plan first. `check` confirms the title matches the file
 and that no slide heading is a learning check.
 
+**An unplugged deck** (Unit 1) has the same rules and this order
+(DECISIONS.md, 2026-12-11):
+
+1. Title, as above.
+2. Objectives, as in the plan.
+3. The Opener's journal prompt, when a reading was due. No slide on a
+   learning check day.
+4. The task and rules the Launch marks "project this," on a slide by
+   itself, and one more slide for each round whose rules change.
+5. Plickers, as above, placed where the Debrief runs it.
+6. What the Debrief writes on the board for students to copy (the five
+   properties, the 16, 8, 4, 2, 1 columns), as an empty frame first and
+   then filled, one step per slide.
+7. The Practice items, each on its own slide, followed by a slide with
+   its worked answer.
+8. The quick check, as above.
+9. Tonight: the reading, or "Nothing to read tonight."
+
+No slide shows an answer before students have worked the problem.
+
 ## Canvas page
 
-`lessons/PAGE_N.N_Short_Name.md`, one per coding lesson, beside its
+`lessons/PAGE_N.N_Short_Name.md`, one per lesson, beside its
 plan and deck (DECISIONS.md, 2026-10-07). Dan posts it in Canvas before
 class, so anything the plan tells him to post for students is on it;
 the plan's Preparation list tells him to post the page whenever the
@@ -130,6 +150,16 @@ reading and nothing else, with no dates. The body, in order (Dan,
    deck's Tonight slide.
 4. **Slides.** The heading and one line, "The slides from class:",
    under which Dan attaches the deck's PDF in Canvas.
+
+**An unplugged page** (Unit 1) has the same four parts
+(DECISIONS.md, 2026-12-11). "In class"
+says what we do and the idea it leads to, in the present tense. The
+readings are Brian Sea's and are posted only inside Canvas: the page
+names the reading by its title and says it is attached to the page,
+and Dan attaches the PDF. `details` names the reading and nothing
+else. If the unit plan keeps an idea unnamed until the activity has
+run, that lesson's page is posted after class, and the plan's
+Preparation says so.
 
 A unit also has a page, `units/NN-name/PAGE_N_Unit.md`, with
 `type: unit`, in this order: what the unit covers; any table students

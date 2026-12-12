@@ -144,6 +144,10 @@ The session ends by telling Dan:
 
 | Package | Writes | Starts after |
 |---|---|---|
+| U1-PLAN | UNIT_1_PLAN.md and PAGE_1_Unit.md | now |
+| U1-A | plan_check's unplugged slots; lessons 1.1-1.4, reading checks, two printables | U1-PLAN approved |
+| U1-B | binary reading, lessons 1.5-1.8, learning check at 1.6, two printables | U1-A |
+| U1-Q | Unit 1 quiz | U1-B |
 | U2-PLAN | UNIT_2_PLAN.md and PAGE_2_Unit.md | now |
 | U2-A | lessons 2.1-2.4, two reading quizzes | U2-PLAN approved |
 | U2-B | lessons 2.5-2.10, two reading quizzes, learning check at 2.6, turtle art spec | U2-A |
@@ -166,6 +170,6 @@ are independent of the Unit 2 and 3 chain and run on whatever day Dan
 picks before fall needs them. Every lesson package's "Writes" entry
 also means the decks, Canvas pages, and Codio quiz files for its
 lessons. Each package's instructions are one file in course/packages/:
-U4-D.md, U4-Q.md, R.md, U5-S.md, U5-F.md, U2.md (the four Unit 2
-packages and REV-2), U3.md (the five Unit 3 packages and REV-3), and
-REV-4.md.
+U1.md (the four Unit 1 packages), U4-D.md, U4-Q.md, R.md, U5-S.md,
+U5-F.md, U2.md (the four Unit 2 packages and REV-2), U3.md (the five
+Unit 3 packages and REV-3), and REV-4.md.

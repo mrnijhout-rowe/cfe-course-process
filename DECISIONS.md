@@ -23,9 +23,6 @@ under the last heading. No entry's wording was changed.*
   (Rationale: the first build's materials carried voice problems Dan
   does not want carried forward; regenerating from scratch is cheaper
   than filtering.)
-- 2026-09-27 [RULE] Unit 1 (Information) is unchanged and stays in the
-  first-build repository. This repository holds a pointer only.
-  (Rationale: Unit 1 taught well and is not part of the redesign.)
 - 2026-09-27 [DEFAULT] Coding lessons run concept, try it, partner
   challenge, Codio exercises, with a short reading quiz at the top when
   a reading was due. Timings and the full shape are in CLAUDE.md, "How class runs". (Rationale: two months of teaching showed the class needs
@@ -283,6 +280,27 @@ section.
   posted in fall 2026, lessons 4.1 and 4.4 to 4.9; generating pages in
   the third person repeats that work for every lesson.)
 
+## Decisions from the Unit 1 setup session (Dan, 2026-12-11)
+
+- 2026-12-11 [RULE] Unit 1 (Information) is rebuilt in this repository
+  for spring 2027 from the first build's structure (lesson sequence,
+  activities, materials), not its prose. A one-time setup session read
+  ../cfe_redesign/units/01-information/ for structure only and recorded
+  it in course/COURSE_OUTLINE.md, "Unit 1: Information (unplugged)"; no
+  later session opens the first build. Supersedes the 2026-09-27 Unit 1
+  entry. The rule lives in course/COURSE.md, "Structure." (Rationale:
+  the first build's Unit 1 materials carried the voice problems the
+  rest of the course left behind, and Unit 4 built here worked.)
+- 2026-12-11 [RULE] Unit 1's readings are Brian Sea's R1 to R3 (2022),
+  in sources/unit_1_carried_over/readings/; they are his, not Dan's to
+  relicense. The rule lives in course/COURSE.md, "Sources." (Rationale:
+  the first build's adapted readings were not carried over.)
+- 2026-12-11 [DEFAULT] Unplugged lessons have their own period shape
+  (Opener, Launch, Activity, Debrief, Practice, Close) and their own
+  deck and page order. They live in course/formats/LESSON.md and
+  course/formats/STUDENT_FACING.md. (Rationale: preference; the coding
+  shape has no place for an unplugged activity.)
+
 ## Carried over from the first build
 
 Dan confirmed these eight as written on 2026-10-05.
@@ -336,6 +354,12 @@ closed or superseded them. Gathered here on 2026-10-08.
   of that date below.*
   *Closed 2026-10-07: Codio. See the reading quiz entry of that date
   below.*
+
+- 2026-09-27 [RULE] Unit 1 (Information) is unchanged and stays in the
+  first-build repository. This repository holds a pointer only.
+  (Rationale: Unit 1 taught well and is not part of the redesign.)
+  *Superseded 2026-12-11: Unit 1 is rebuilt here from the first
+  build's structure. See the Unit 1 setup session entries above.*
 
 ### Carried over from the first build (Dan, 2026-10-05)
 

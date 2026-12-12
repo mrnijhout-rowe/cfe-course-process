@@ -1,16 +1,18 @@
-# Unit 1: Information (pointer)
+# Unit 1: Information
 
-Unit 1 was built and taught in the first-build repository and is
-unchanged. It lives at:
+Unit 1 is unplugged: eight 50-minute lessons with no computers until a
+short Python demonstration in the last one. It was taught in fall 2026
+from the first build. On 2026-12-11 Dan chose to rebuild it in this
+repository for spring 2027, keeping the first build's structure and
+none of its prose.
 
-    ../../../cfe_redesign/units/01-information/
+- The structure (lessons, activities, materials, the learning check,
+  the quiz, and what students know when they reach Unit 2) is in
+  course/COURSE_OUTLINE.md, "Unit 1: Information (unplugged)".
+- The work packages that write this folder are in
+  course/packages/U1.md, and their order in course/BUILD_PLAN.md.
+- The readings (Brian Sea's R1 to R3) and the Fab Lab kit's print
+  masters are in sources/unit_1_carried_over/.
 
-Eight 50-minute lessons: information as data plus context, declarative
-description, imperative instructions, Knuth's properties of algorithms,
-binary place value and fluency, designing a text code (students
-reinvent the ASCII problem), then Quiz 1 and first contact with Python.
-Readings R1 through R4 and the Fab Lab manipulatives are in that folder.
-
-Nothing from that folder is copied here, and nothing here depends on
-its contents beyond the fact that students arrive in Unit 2 knowing
-binary, ASCII, and what an algorithm's five properties are.
+Nothing in this folder comes from the first build, and no session
+opens the first build to write it.

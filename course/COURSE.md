@@ -41,9 +41,10 @@ structure, and 2026-10-08 in the governance audit.
   both semesters: Unit 2, Python Foundations (Think Python chapters 1
   to 4); Unit 3, Decisions and Recursion (chapters 5 and 6); Unit 4,
   Data Structures (chapters 7 to 11). Unit 5 is the speed run and final
-  project. Unit 1, Information, is unplugged, taught, and unchanged
-  from the first build (DECISIONS.md, 2026-10-05 and 2026-09-27).
-- This build is the plan for spring 2027 from the first coding lesson.
+  project (DECISIONS.md, 2026-10-05). Unit 1, Information, is
+  unplugged; it is rebuilt here from the first build's structure
+  (DECISIONS.md, 2026-12-11).
+- This build is the plan for spring 2027 from the first lesson.
   The rest of fall 2026 was built first, from the same structure. Fall
   2026 students were taught chapters 1 to 6 as one unit called Unit 2;
   what they know is in units/02-python-foundations/UNIT_2_AS_TAUGHT.md
@@ -54,8 +55,10 @@ structure, and 2026-10-08 in the governance audit.
 
 ## Sources
 
-- **Unit 1:** the department's reading series (R1 to R4), in the
-  first-build repository. Done.
+- **[RULE] Unit 1:** Brian Sea's readings R1 to R3 (2022), in
+  sources/unit_1_carried_over/, his and not Dan's to relicense
+  (DECISIONS.md, 2026-12-11). A reading on binary is written here
+  (Dan, 2026-12-11).
 - **[RULE] Think Python**, 3rd edition, by Allen Downey, is the reading
   and the source of examples for the coding units. Every student has
   the print book; the chapter notebooks are in sources/thinkpython/.
@@ -88,7 +91,7 @@ structure, and 2026-10-08 in the governance audit.
   try-its, partner challenges, mini-projects, and projects. Code in
   the materials uses nothing newer than Python 3.10 (DECISIONS.md,
   2026-10-05).
-- Canvas carries the course page. Each coding lesson has a Canvas page
+- Canvas carries the course page. Each lesson has a Canvas page
   written here and pasted in by Dan before class, with a unit page and
   a project page (course/formats/STUDENT_FACING.md). Reading quizzes
   run in Codio, reached through a link in Canvas; unit quizzes are

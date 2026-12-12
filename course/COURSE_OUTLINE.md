@@ -4,7 +4,8 @@ Status: APPROVED 2026-10-05. Written 2026-10-05 and revised the same
 day to apply Dan's answers, which are recorded at the end of this file;
 Dan approved it in the build plan's step 0.1 (now in
 course/archive/BUILD_LOG.md). It replaces the 2026-09-27
-outline.
+outline. The Unit 1 section was added on 2026-12-11, with Dan's
+answers to the setup questions applied the same day.
 
 This file is the course structure: the units, every lesson in one line,
 what is read, what is assigned in Codio, where the peer instruction
@@ -22,8 +23,9 @@ stated in CLAUDE.md, course/COURSE.md, and course/formats/.
 ## Taught so far (fall 2026, weeks 1 through 7)
 
 - **Unit 1: Information** (weeks 1 to 2). Eight lessons, unplugged,
-  ending in Quiz 1. Unchanged from the first build; see
-  units/01-information/README.md.
+  ending in Quiz 1, taught from the first build. It is rebuilt here
+  for spring 2027 from the same structure, which the Unit 1 section
+  below records.
 - **Think Python chapters 1 to 6, taught as one unit called Unit 2**
   (weeks 2 to 7). In this outline's numbering that content is Units 2
   and 3. Expressions, types, variables, print and f-strings, functions
@@ -44,7 +46,7 @@ stated in CLAUDE.md, course/COURSE.md, and course/formats/.
 
 | Unit | What | Think Python | Lessons | Spring 2027 | Fall 2026 |
 |---|---|---|---|---|---|
-| 1 | Information | none (department readings) | 8 | weeks 1-2 | taught |
+| 1 | Information | none (Brian Sea's readings R1 to R3) | 8 | weeks 1-2 | taught, from the first build |
 | 2 | Python Foundations | chapters 1-4 | 10 | weeks 3-5 | taught, in an earlier shape |
 | 3 | Decisions and Recursion | chapters 5-6 | 13 | weeks 6-8 | taught, in an earlier shape, without recursion |
 | 4 | Data Structures | chapters 7-11; chapter 12 feeds the project | 16 | weeks 9-12 | weeks 8-11 |
@@ -168,6 +170,295 @@ not checked. Page numbers are the PDF's.
 None of these blocks an assignment. Each is one line in that lesson's
 plan, telling Dan what students will meet in Codio that class has not
 covered.
+
+## Unit 1: Information (unplugged)
+
+Eight lessons, with no computers until a short demonstration in the
+last one. Taught in fall 2026 from the first build and rebuilt here for
+spring 2027 from that build's structure: its lesson sequence, its
+activities, and the materials each lesson used, recorded in this
+section on 2026-12-11. This section is the record of that structure;
+no session opens the first build again.
+Lessons follow the unplugged shape in course/formats/LESSON.md.
+
+**What the unit is about.** People understand each other because they
+already share a language, experiences, and common sense, and a listener
+who shares a lot fills in the gaps in what we say. The unit gives
+students listeners who share less and less: a partner who cannot see
+the object, a partner with no shared words, a classmate playing a robot
+who does exactly what the words say, and finally a strip of paper that
+carries only 0s and 1s. The ideas of the unit (types, algorithms,
+binary, a text code) are the tools people use when little or nothing is
+shared. In each lesson students meet the problem in an activity first,
+and the reading or the debrief gives it its name.
+
+**Readings.** Brian Sea's three CS4120 readings (2022), in
+sources/unit_1_carried_over/readings/, with a markdown copy of each
+beside its PDF: R1 Information, R2 Describing Declarative Information,
+R3 Describing Imperative Information. Each is assigned at the end of
+the lesson whose activity it names and is due the next lesson. R1 and
+R2 end with two "Questions and Inquiries" each; R3 has none, and its
+questions sit in "Think About" boxes. There is no original reading on
+binary. A short one is written for CS4120, assigned at the end of 1.5
+and due 1.6 (Dan, 2026-12-11; course/packages/U1.md).
+
+**How the readings are checked:** by journal, not by quiz (Dan,
+2026-12-11). The lesson a reading is due opens with a journal prompt on
+it, an elbow partner swap, and a few voices, and Dan glances at
+journals while circulating. Lesson 1.2 adds a Plickers round on R1.
+Students do not use Codio in this unit.
+
+| # | The idea | Reading due | Materials | Peer instruction | What students do |
+|---|---|---|---|---|---|
+| 1.1 | Information is data read in a context, with logic; a thing is different from its representation. | none | the three animal images from R1; Plickers cards; object cards in three envelopes, one per round; table whiteboards; journals, handed out today | new | Vote on which image is Dan's favorite as facts arrive; a describing game in three rounds; a first journal entry |
+| 1.2 | Declarative information: a type (attributes and operations), a literal, a variable, a constant, a list. | R1 | one deck of playing cards per table; table whiteboards; Plickers cards; one index card per student | new | Describe "a card" well enough that a stranger could make the deck; classify everyday things with the new terms; write sandwich directions on an index card |
+| 1.3 | Imperative information: directions for a listener that does exactly what the words say and fills no gaps. | R2 | sandwich supplies; the robot language half-sheet, one per group of three; 8 to 12 loose floor tiles; an object to serve as the prize; table whiteboards | none | Watch Dan carry out the sandwich cards word for word; write a program in a small robot language, get it checked for grammar, run it on a floor maze, then run it again on a rearranged maze |
+| 1.4 | Knuth's five properties of an algorithm. Then: how many patterns two symbols make, and rules that list them in order. | R3 | photos of 1.3's failed programs; the sandwich cards; a token bag and a mat (side A) per group; half sheets of paper | new | Sort yesterday's failures under the five properties; break the robot's Capture word into arm steps; list every three-position pattern of circles and squares, write rules that put them in order, and trade rules with another group |
+| 1.5 | Binary: place value, and converting between binary and decimal both ways. | none | the dot cards across the front wall; a mat (side B) and tokens per group; table whiteboards | new | Count to 31 on one hand; read and build numbers on the mats; conversion rounds on whiteboards, checking each answer by reading it back |
+| 1.6 | Binary fluency; how many bits it takes to label N things; how many values k bits make and the largest number they hold. | the binary reading; **learning check** on 1.1 to 1.4 | table whiteboards; mats and tokens within reach for anyone who needs them | new | Speed rounds of conversions; patterns read straight off a binary number; how-many-bits problems |
+| 1.7 | Text in bits: fixed width, bits per symbol, ASCII, and a look at Unicode. | none | word cards in three stacks plus a spare stack; paper strips; two index cards per pair; the ASCII wall chart; one byte strip per pair; mats and tokens for pairs who finish early | new | With a partner, design a code that uses only 0 and 1, send words in three rounds that each break most codes, and redesign between rounds; decode one byte each of a class message with the ASCII chart |
+| 1.8 | The unit quiz; a first look at Python reading binary and ASCII. | none | the quiz; a Python prompt on the projector; the class set of Think Python | none | Take the quiz (about 30 minutes); watch a three-line Python demonstration; get the book and start chapter 1 |
+
+"New" means the questions are written for this course: Cynthia Taylor's
+bank has nothing on this unit's topics. The 1.1 image vote runs on
+Plickers but is an activity, not a peer instruction question; without
+cards in hand it runs on fingers (Dan, 2026-12-11).
+
+### The activities
+
+- **Favorite-image vote (1.1, about 8 minutes).** The three animal
+  photographs from the start of R1 go on the screen, and students vote
+  on Plickers for the one that is Dan's favorite. Dan gives facts one at
+  a time and the class votes again after each, until one fact settles
+  it. The first build used R1's two facts (furry animals; it meows) with
+  one fact between them that ruled nothing out. The board gets the
+  idea in R1's words: data, read in a context, with logic, gives
+  information. Then the first journal entry: a moment from the
+  student's own day when data became a conclusion, with the data, the
+  context, and the conclusion named.
+- **Describing game (1.1, about 18 minutes, then an 8-minute debrief).**
+  Pairs, one describer and one receiver, roles swapping each round; an
+  odd student makes a trio with two receivers. Each round the describer
+  draws a card naming an object from that round's envelope and keeps it
+  hidden, and the receiver draws on the table whiteboard what they hear.
+  Round 1: the receiver cannot see the card, and words are allowed.
+  Round 2: no words, only sounds and gestures. Round 3: words are back,
+  but the receiver is treated as never having seen the object, and the
+  describer may not name it, its parts, or its kind (a tree is one of
+  the round 3 objects). The cards are turned over and the receiver
+  names the object. Round 2 mostly works and round 3 mostly fails; the
+  debrief asks why the round with full language was the hardest, and
+  lands on shared experience, not vocabulary, as what makes
+  communication work. A short close puts R1's Table 1.1 on the screen
+  (seven representations of "tree," Morse among them) to name the
+  difference between a thing and its representation.
+- **The card challenge (1.2, about 18 minutes, then 10 to name it).**
+  Tables of three or four, one deck of playing cards each, Jokers left
+  in. Each table writes on its whiteboard a description of "a card"
+  complete enough that a stranger who has never seen playing cards could
+  make the whole deck. Dan pushes tables from what a card has (rank,
+  suit) to what you can do with one (flip it, read it). Near the end,
+  each table shuffles its cards face down and one student puts one card
+  in the middle without looking at it; tables write what they can say
+  about that card as it lies there. The debrief names the type (the
+  description), the literal (a face-up card), the variable (the
+  face-down card: its type known, its value not), and the list (the
+  deck), in R2's order, and adds the constant (a name for one value
+  that never changes, such as the speed of light). R2 uses the same
+  playing card example.
+- **Classifying everyday things (1.2, about 6 minutes).** A quick round,
+  on Plickers or fingers, with an argument after each vote: a music
+  queue, the temperature outside, pi, the number of days in a week, a
+  date of birth. Several answers can be defended; the reasons matter.
+- **Sandwich directions (end of 1.2, 2 minutes; start of 1.3, about 8
+  minutes).** At the end of 1.2 each student writes directions for
+  making a peanut butter and jelly sandwich on an index card, in two
+  minutes, and hands it in. Dan picks three or four with different
+  kinds of gaps (a missing tool, a missing amount, an unopened jar,
+  steps in the wrong order). At the start of 1.3 he reads them aloud a
+  line at a time and does exactly what each line says, with real
+  supplies, and asks after each card whether he followed the
+  directions. Peanut allergies are checked first; sunflower butter, or
+  sealed jars that are never opened, can stand in. This descends from
+  Brian Sea's Human Robot activity.
+- **The robot maze (1.3, about 37 minutes).** Brian Sea's robot
+  exercise. Groups of three write a program for a robot (named Herbie
+  in his exercise) that must reach a prize at the end of a reactor
+  hallway and capture it, using only the words on a half-sheet: thirteen
+  action words, two sensors, and If, Repeat, and While blocks.
+  course/packages/U1.md has the language. Groups draft on table
+  whiteboards with the practice maze, laid out in loose tiles on the
+  floor, in view. Dan acts as the compiler: he checks a program's
+  grammar only, reports every error in one pass by line number, and says
+  nothing about whether it will work. A program that passes gets a run:
+  one student reads the program aloud a line at a time, and another,
+  the robot, does exactly that, into walls if that is what it says.
+  Groups that fail go back to the whiteboard. Once a group succeeds,
+  Dan rearranges the tiles and the program runs again: programs that
+  count steps fail, and programs that use the sensors survive. Fast
+  groups get harder tasks (a hallway whose length is set after the
+  program is handed in; bring the prize back out; start anywhere).
+  Dan photographs three or four failed programs, with the groups'
+  permission, for 1.4. The failures are not named today.
+- **Naming the failures (1.4, about 25 minutes).** A journal prompt on
+  which of R3's properties the student's group program broke, then a
+  whole-class board session: the five properties across the top, and
+  the photographed programs and some sandwich cards placed under them
+  one at a time, by vote and argument. Then the class breaks the
+  robot's one-word Capture into the arm and hand words it stands for,
+  which is R3's modularization: a solved step becomes a single word in a
+  bigger solution. The five-property table stays on the board for the
+  learning check.
+- **Circles and squares (1.4, about 25 minutes).** Groups get a mat
+  (side A, rows of cells) and a bag of circle and square tokens. Using
+  three cells per row, they lay out every different pattern and prove
+  they have them all (8, because each position has two choices). Then
+  they put the eight in an order and write rules, on a half sheet,
+  giving the first pattern and how to get from any pattern to the next.
+  Paired groups trade rule sheets and rebuild each other's list from
+  the rules alone, then compare row by row. Last, groups predict how
+  many patterns four positions make (16) before laying any out. The
+  rules most groups write are counting in binary. From code.org's
+  Computer Science Principles, Unit 1 (CC BY-NC-SA). Extension
+  problems: prove the rules give every pattern exactly once; find the
+  100th pattern without listing the 99 before it.
+- **Binary on fingers, mats, and dot cards (1.5).** A warm-up rebuilds
+  the eight patterns from the rules and predicts five positions (32);
+  the class counts from 0 to 31 on one hand, each finger a position,
+  up for 1 (10 minutes); mats turn to side B, columns 16, 8, 4, 2, 1,
+  where a token in a column means 1 and an empty column means 0, under
+  the dot cards on the front wall (10 minutes); then rounds of
+  conversions both ways on whiteboards, each answer checked by
+  converting it back (about 17 minutes). Mats stay in reach as a
+  fallback. The finger count and the mats also come from code.org's
+  Unit 1, the mat standing in for its Flippy Do.
+- **Speed rounds and how many bits (1.6).** After the learning check:
+  conversions both ways on whiteboards, boards up on a count, including
+  each student's partner's birthday (day of the month) in binary; then
+  bigger numbers and three patterns (all ones is one less than the next
+  column; doubling adds a 0 on the right; the last digit says odd or
+  even). Then the one new idea, kept at 10 minutes: to give N things
+  different labels you need the smallest k for which 2^k is at least N
+  (a state's 100 counties need 7 bits, because 64 is too few and 128 is
+  enough), and k bits make 2^k values but hold at most 2^k - 1, because
+  one pattern is zero. Spare items: overflow (a 5-bit counter at 11111
+  plus one), race pairs, base 16.
+- **Designing a text code (1.7, about 24 minutes of rounds, then 15 to
+  name what happened).** Pairs; an odd student checks decodes. Each pair
+  writes a codebook on two index cards, one copy each. The sender draws
+  a hidden word card and writes only 0s and 1s on a paper strip; the
+  receiver decodes it, and the word must come back exactly. No talking
+  or other marks once sending starts. Round 1 uses short lowercase
+  words; round 2, words with one capital letter; round 3, words with a
+  digit and a space; a spare round adds punctuation. Pairs redesign
+  their code between rounds. Codes that give letters different lengths
+  break because the receiver cannot tell where a letter ends; gaps or
+  commas between letters are a third symbol; each bigger set of symbols
+  needs more bits. Dan writes up what broke, in the students' words,
+  then names it: fixed width, bits per symbol (26 letters need 5, with
+  capitals 6, with the space and punctuation 7), separators as a third
+  symbol (Morse code's pauses), and ASCII, the 1963 standard that made
+  the same choices: 7 bits, 128 codes. The ASCII wall chart goes up.
+  Each pair decodes one 8-bit strip of a class message, and the letters
+  go up on the board in the slots numbered on the strips (the first
+  build's message was HELLO WORLD, which includes a space). A few
+  minutes on Unicode, which numbers the characters of every writing
+  system and emoji. Students close by writing the story of their code
+  in their journals: what it assumed, what broke it, what they changed.
+- **Quiz and Python (1.8).** The quiz takes about 30 minutes. Then Dan
+  types three lines at a Python prompt: a binary number written with
+  the `0b` prefix, which Python shows as decimal; a comparison of 7 with
+  `0b111`, which is `True`; and `chr` of two binary codes, which spells
+  "HI" from the ASCII table. Then the class set of Think Python goes
+  out and chapter 1 is assigned.
+
+**Timing** (Dan, 2026-12-11). Three things wait for their moment,
+because telling students early would remove the problem: the sandwich
+cards are collected at the end of 1.2 without explaining their use;
+groups whose 1.3 program only fits the practice maze are not warned
+before the tiles move; and the ASCII wall chart stays down until the
+1.7 debrief. Nothing else is held back. "Binary" can be said in 1.4
+when it comes up, the 1.8 demonstration can be announced, the 1.2
+question about "seven," 7, and VII is answered in its debrief, and
+every Canvas page, 1.7's included, is posted before class.
+
+### The Fab Lab kit
+
+The kit is made; sources/unit_1_carried_over/fablab/FABLAB_README.md
+lists it. Ten groups at most, one bag (20 circles and 20 squares) and
+one mat each.
+
+| Item | Used in |
+|---|---|
+| Circle and square tokens | 1.4 (patterns), 1.5 (place value), 1.6 (fallback), 1.7 (an extra challenge for pairs who finish early: send on the mat) |
+| Table mats, side A (pattern rows) | 1.4 |
+| Table mats, side B (16, 8, 4, 2, 1 columns) | 1.5, 1.6 (fallback), 1.7 (extra challenge) |
+| Dot cards, 16 to 1 | 1.5, taped across the front wall in order; up through 1.6 |
+| ASCII wall chart (uppercase A to Z, decimal and 8-bit binary) | 1.7 from the debrief on; covered on 1.8 quiz day, since the quiz prints its own table |
+
+Outside the kit, the unit needs: playing cards (about eight decks),
+index cards, 8 to 12 loose floor tiles (have 14), sandwich supplies,
+paper strips, and printed object cards, word cards, robot half-sheets,
+and byte strips, which the lesson packages write.
+
+### Learning check and quiz
+
+**Learning check, opening 1.6,** on lessons 1.1 to 1.4, in the format
+of course/formats/ASSESSMENTS.md. The first build's check sat at the
+end of 1.6 and asked students to label the data, context, and
+information in a game-clock moment; to say what is wrong with two
+claims about the declarative terms; to trace a short robot program on a
+small map; and to explain why a step-counting robot program failed on a
+rearranged maze and fix it with a sensor. The fourth question, the one
+that rewards a student's own work, can draw on the group's robot
+program from 1.3; the unit plan decides.
+
+**Unit 1 quiz, in 1.8.** In the first build it was a paper quiz of 30
+points in about 30 minutes, with an ASCII table of the uppercase
+letters printed on it: six conversions, three each way (12 points); two
+how-many-bits questions, one on labeling N things and one on how many
+values versus the largest number (4); decoding a four-letter ASCII
+message, and one sentence on why the receiver can split an unbroken
+stream into letters (6); an everyday algorithm with two of Knuth's
+properties broken, to name, quote, and fix (4); a short paragraph on
+one moment in the unit when a working design met an input it was not
+built for (4); and an optional bonus on prices stored in a 5-bit
+register, which ends in overflow (2). Data and context and the
+declarative terms were left to the learning check. The rebuilt quiz
+keeps this paper form, topics, and point split (Dan, 2026-12-11), a
+departure from the Canvas form in course/formats/ASSESSMENTS.md; it
+has no review guide. About a fifth of the Unit 2 quiz comes back to
+this unit.
+
+### What students know arriving in Unit 2
+
+- Data, context, and information; a thing versus its representation;
+  declarative and imperative information.
+- Type, attribute, operation, literal, variable, constant, list,
+  precondition, postcondition, in R2's sense, with no syntax.
+- Knuth's five properties of an algorithm (definiteness, input, output,
+  effectiveness, finiteness), with a broken example of each from class;
+  atomic steps and modularization, from R3.
+- A program in a small language with If, Repeat, and While, written,
+  checked for grammar, and run by a classmate; the difference between a
+  program that breaks the grammar and one that runs and does the wrong
+  thing.
+- Binary place value; converting between binary and decimal both ways,
+  up to seven bits, checked by converting back.
+- The smallest k for which 2^k is at least N; 2^k values and a largest
+  value of 2^k - 1.
+- Fixed-width codes, ASCII as a 7-bit table of 128 codes (uppercase A
+  is 65), and that Unicode extends it to every writing system.
+- They have seen Python read `0b` numbers and turn a code into a
+  character with `chr` (the 1.8 demonstration), and typed nothing.
+
+**Final-project pointers from Unit 1:** error correction (how a QR code
+still scans when part of it is torn away), compression (Huffman
+coding), and how Unicode decides which characters get a number.
+
+**Cut point:** fold 1.6 into its neighbors: the how-many-bits idea
+moves to the end of 1.5 or the start of the 1.7 debrief, and the
+learning check opens 1.7.
 
 ## Unit 2: Python Foundations (Think Python chapters 1 to 4)
 

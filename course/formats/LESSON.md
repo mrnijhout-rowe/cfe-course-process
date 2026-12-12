@@ -24,6 +24,7 @@ the materials pipeline names each output after its file.
 | Learning check | `assessments/CHECK_4.6_Short_Name.md`, named by the lesson it is marked on | ASSESSMENTS.md |
 | Unit quiz, review guide | `assessments/QUIZ_4_Unit_Quiz.md`, `materials/CODIO_4_Quiz_Review/` | ASSESSMENTS.md |
 | Plickers sheet | `materials/PLICKERS_4_Questions.md`, one per unit | this file |
+| Printable for an unplugged lesson | `materials/PRINT_1.3_Short_Name.md` | this file |
 | Codio fix | `materials/CODIO_FIX_4.4_Short_Name.md`, named by the lesson that assigns the assignment, with the assignment's title as the short name; its JSON in `materials/CODIO_FIX_4.4_Assessments/` | this file |
 | Codio guide spec | `materials/CODIO_3.4_Short_Name.md` | UNIT_AND_PROJECT.md |
 | Larger mini-project | `assessments/MINI_2.10_Short_Name.md` | UNIT_AND_PROJECT.md |
@@ -167,6 +168,69 @@ input, for blocks that cannot run here, and for random output. Error
 messages differ a little between Python versions; paste what the run
 gave (Dan, 2026-10-05).
 
+## Unplugged lesson plan
+
+Unit 1 runs without computers (course/COURSE_OUTLINE.md, Unit 1). Its
+plans keep the sections above except Codio, with this Agenda in place
+of the coding one (DECISIONS.md, 2026-12-11). Times are a starting point for a 50-minute period;
+a plan that needs a different split says so in one line.
+
+```markdown
+## Agenda
+### Opener (5 min)     when a reading was due: a journal prompt on it,
+                       then elbow partner, then two or three voices; on
+                       a lesson the unit plan marks, "Learning check
+                       (10 min)" with a pointer to the CHECK file;
+                       otherwise a short warm-up that starts the problem
+### Launch (5 min)     the problem in plain sentences, the grouping,
+                       what each group gets, and the rules, marked
+                       "project this"; when Dan performs something (the
+                       sandwich directions), its steps in order
+### Activity (20 min)  what students do, round by round with minutes;
+                       what Dan asks while circulating and what to
+                       watch for; the answers
+### Debrief (12 min)   one or two questions run journal first, then
+                       partner, then room; the idea named with its real
+                       term and written on the board; the peer
+                       instruction questions
+### Practice (5 min)   short items that use the named idea, whiteboards
+                       up on a count, each with its worked answer
+### Close (3 min)      the reading assigned, and a journal line if
+                       there is one
+```
+
+- **Two problems in one period** (1.4) run Launch, Activity, and
+  Debrief twice, headed "Activity 1," "Debrief 1," and so on.
+- **A learning check lesson** says in one line what it shortens.
+- **Peer instruction** runs in the Debrief, after the idea has a name,
+  under the rules above, with one change: Cynthia Taylor's bank has no
+  questions on this unit, so every question is written for CS4120 and
+  says so. An answer that rests on arithmetic shows the working. A
+  Plickers vote that is part of an activity (1.1's image vote) is not a
+  peer instruction question and is not counted.
+- **Over-provision** comes as extra rounds, harder items, and
+  extension problems for groups that finish, under Extras, and the plan
+  says which rounds Dan can cut.
+- **Preparation** lists every physical thing with a count per group,
+  and names the Fab Lab kit item
+  (sources/unit_1_carried_over/fablab/FABLAB_README.md) or what Dan
+  buys or prints.
+- **Pitfalls** are the wrong ideas students voice and the ways the
+  activity goes wrong in the room (a robot who quietly fixes the
+  program, a code that only works for lowercase), each with what to
+  say.
+- **Printables** that students handle (cards, a half-sheet, strips) are
+  one file each, `materials/PRINT_1.3_Short_Name.md`, with any key below
+  `<!-- pipeline: only teacher -->` and a divider, and
+  `<!-- pipeline: end only -->` as the last line, as a learning check
+  has.
+- **Code** appears only where a plan shows Python, and follows the code
+  rules above.
+
+`check` confirms these slots, and counts the peer instruction questions
+under Debrief, in a plan whose lesson number starts with 1 (package
+U1-A adds this to tools/plan_check.py).
+
 ## Plickers sheet
 
 One paste-ready sheet per unit, `materials/PLICKERS_N_Questions.md`.
@@ -211,3 +275,5 @@ editor. The lesson plan's Preparation list points at the fix.
 - Each mini-project has its brief, its options, what to look for, and
   a sample solution that was run.
 - No bank question is used twice in the unit.
+- Unplugged plan: the Agenda above, every physical item counted in
+  Preparation, and each printable in its own file.

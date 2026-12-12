@@ -63,10 +63,10 @@ the first build, and how outputs are made.
   ../cfe_redesign. Its lesson plans, slides, pages, notebooks,
   assessments, and specs are not opened, quoted, or imitated here; its
   materials carried voice problems Dan does not want back. README.md
-  lists the only things carried over. Unit 1 stays there, pointed at
-  from units/01-information/README.md. If a question can only be
-  answered by reading the old repository, ask Dan (DECISIONS.md,
-  2026-09-27).
+  lists the only things carried over. Unit 1 is rebuilt here from the
+  structure recorded in course/COURSE_OUTLINE.md. If a question can
+  only be answered by reading the old repository, ask Dan
+  (DECISIONS.md, 2026-09-27).
 - **Git.** Dan drives it unless he says otherwise. Commits are the
   project record; there are no session transcripts.
 - **Making outputs** (Word files, slides, Canvas HTML) is a separate
